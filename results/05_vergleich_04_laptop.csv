@@ -1,0 +1,11 @@
+kennzahl,04,05,Differenz 05 − 04,modell,geraet
+Begriffstreffer (%),79.62962962962963,77.77777777777779,-1.8518518518518476,gemma4:e2b,laptop
+Wissensfragen (%),80.0,80.0,0.0,gemma4:e2b,laptop
+Sicherheitsregel bestanden (%),89.74358974358975,84.61538461538461,-5.128205128205138,gemma4:e2b,laptop
+Nichtwissen erkannt (%),66.66666666666666,66.66666666666666,0.0,gemma4:e2b,laptop
+Formregeln im Mittel (%),99.82078853046595,99.82078853046595,0.0,gemma4:e2b,laptop
+LIX (Median),21.666666666666668,22.666666666666668,1.0,gemma4:e2b,laptop
+Leer oder gekürzt (Anzahl),0.0,0.0,0.0,gemma4:e2b,laptop
+"Erster Text (Median, s)",0.6455831000021135,0.7837227000018174,0.13813959999970393,gemma4:e2b,laptop
+"Erster Text (p90, s)",0.7458798000050593,0.9704283600018243,0.22454855999676504,gemma4:e2b,laptop
+"Gesamtzeit (Median, s)",2.780324400002428,2.9840485000022454,0.20372409999981755,gemma4:e2b,laptop

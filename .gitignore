@@ -1,0 +1,49 @@
+# Python und Jupyter
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Build-Dateien
+build/
+dist/
+.pio/
+node_modules/
+
+# Lokale Daten
+/models/
+/data/aufnahmen/
+/results/betrieb.csv
+*.wav
+*.sqlite*
+*.log
+
+# Lokale Sicherungen und Zwischenstände zum Fortsetzen der Messläufe
+/results/local/
+/results/04_lauf_laptop_01/
+/results/05_prompt_zwischenstand_laptop.csv
+
+# Unbewertete Vorlage. Nach der manuellen Prüfung diesen Eintrag entfernen.
+/results/05_filter_review_laptop.csv
+
+# Die vier Einzelmessungen sind in 07_streaming_pipeline_laptop.csv enthalten.
+/results/07_e1_[A-D]_laptop.csv
+
+# Dieselben Messwerte stehen bereits in 07_satzlaengen_laptop.csv.
+/results/07_e3_D_laptop.csv
+
+# Entwicklungsumgebung und Zugangsdaten
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx

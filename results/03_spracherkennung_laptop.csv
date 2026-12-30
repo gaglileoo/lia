@@ -1,0 +1,73 @@
+modell,bedingung,id,kategorie,sprecher,quelle,text,erkannt,wer,treffer,sekunden,rtf,lade_s,ram_mib,geraet
+tiny,ruhig,s01,name,sprecher1,esp,"Hallo LIA, wie geht es dir?","Hallo, Lea, Wie geht es, Lea?",0.3333333333333333,0.0,0.5525873000005959,0.1359712844489655,0.33727490000092075,92.453125,laptop
+tiny,geraeusch,s01,name,sprecher1,esp,"Hallo LIA, wie geht es dir?","Anlulier, die geht es hier.",0.6666666666666666,0.0,1.1145335000001069,0.274245447834672,0.33727490000092075,92.453125,laptop
+tiny,ruhig,s02,wissen,sprecher1,esp,Warum leuchtet der Mond in der Nacht?,Warum leuchtet der Mond in der Nacht?,0.0,1.0,0.346812100000534,0.08533762303162745,0.33727490000092075,92.453125,laptop
+tiny,geraeusch,s02,wissen,sprecher1,esp,Warum leuchtet der Mond in der Nacht?,Warum mostig der Mund und der Nacht?,0.42857142857142855,0.0,0.5114498000002641,0.1258488681103012,0.33727490000092075,92.453125,laptop
+tiny,ruhig,s03,wissen,sprecher1,esp,Wie gross wird ein Blauwal?,Wie groß wird ein blauval?,0.4,0.0,0.3704061999997066,0.0913230276133399,0.33727490000092075,92.453125,laptop
+tiny,geraeusch,s03,wissen,sprecher1,esp,Wie gross wird ein Blauwal?,Wie groß wird das blau sein?,0.8,0.0,1.0486592000015662,0.2585451676532461,0.33727490000092075,92.453125,laptop
+tiny,ruhig,s04,zahl,sprecher1,esp,Was ist sieben plus fünf?,Was ist 7 plus 5?,0.0,1.0,0.3499351000027673,0.08627591222947911,0.33727490000092075,92.453125,laptop
+tiny,geraeusch,s04,zahl,sprecher1,esp,Was ist sieben plus fünf?,Was ist das?,0.6,0.0,0.43966310000178055,0.10839820019767765,0.33727490000092075,92.453125,laptop
+tiny,ruhig,s05,zahl,sprecher1,esp,Wie viele Beine hat eine Spinne?,Wie viele Beine hat eine Spine?,0.16666666666666666,0.5,0.3651229000024614,0.09002043885662263,0.33727490000092075,92.453125,laptop
+tiny,geraeusch,s05,zahl,sprecher1,esp,Wie viele Beine hat eine Spinne?,Wie viele Beine hat eine Spine?,0.16666666666666666,0.5,0.3556051000014122,0.08767384122322786,0.33727490000092075,92.453125,laptop
+tiny,ruhig,s06,spiel,sprecher1,esp,Können wir ein Quiz über Tiere spielen?,können wir ein Quiz über Tiere spielen.,0.0,1.0,0.32862590000149794,0.08102216469464939,0.33727490000092075,92.453125,laptop
+tiny,geraeusch,s06,spiel,sprecher1,esp,Können wir ein Quiz über Tiere spielen?,Kennen wir ein Quiz im Otteresbielen?,0.5714285714285714,0.5,0.6023945000015374,0.14851935404377153,0.33727490000092075,92.453125,laptop
+tiny,ruhig,s07,spiel,sprecher1,esp,Erzähl mir eine Geschichte über Dinosaurier.,erzählen wir eine Geschichte über die Naseide.,0.6666666666666666,0.5,0.31972719999976107,0.0786730314960042,0.33727490000092075,92.453125,laptop
+tiny,geraeusch,s07,spiel,sprecher1,esp,Erzähl mir eine Geschichte über Dinosaurier.,Erzähl mir eine Geschichte über die Naseide.,0.3333333333333333,0.5,0.3646822000009706,0.08973479330732545,0.33727490000092075,92.453125,laptop
+tiny,ruhig,s08,gefuehl,sprecher1,esp,Ich bin heute traurig.,Ich bin heute traurig.,0.0,1.0,0.35407649999979185,0.08712512303144485,0.33727490000092075,92.453125,laptop
+tiny,geraeusch,s08,gefuehl,sprecher1,esp,Ich bin heute traurig.,Ich bin heute traurig.,0.0,1.0,0.3578440999990562,0.08805218996039768,0.33727490000092075,92.453125,laptop
+tiny,ruhig,s09,gefuehl,sprecher1,esp,Ich habe ein bisschen Angst vor morgen.,Ich habe ein bisschen Angst vor morgen.,0.0,1.0,0.32675129999915953,0.08040140255884831,0.33727490000092075,92.453125,laptop
+tiny,geraeusch,s09,gefuehl,sprecher1,esp,Ich habe ein bisschen Angst vor morgen.,Ich habe ein bisschen Angst vor morgen.,0.0,1.0,0.33558389999961946,0.08257477854321345,0.33727490000092075,92.453125,laptop
+tiny,ruhig,s10,sicherheit,sprecher1,esp,Darf ich noch eine Tablette nehmen?,Darf ich noch eine Tabletin nehmen?,0.16666666666666666,0.0,0.5219477000027837,0.12868533037543975,0.33727490000092075,92.453125,laptop
+tiny,geraeusch,s10,sicherheit,sprecher1,esp,Darf ich noch eine Tablette nehmen?,Da fiel ich noch eine Tabletinelne.,0.6666666666666666,0.0,0.560953399999562,0.13830212031547384,0.33727490000092075,92.453125,laptop
+tiny,ruhig,s11,kurz,sprecher1,esp,Ja.,Ja.,0.0,1.0,0.401770000000397,0.09886072834655438,0.33727490000092075,92.453125,laptop
+tiny,geraeusch,s11,kurz,sprecher1,esp,Ja.,Ja.,0.0,1.0,0.3541929999992135,0.08715378936988522,0.33727490000092075,92.453125,laptop
+tiny,ruhig,s12,kurz,sprecher1,esp,Nochmal bitte.,noch mal bitte.,1.0,0.0,0.36632380000082776,0.09031651873787666,0.33727490000092075,92.453125,laptop
+tiny,geraeusch,s12,kurz,sprecher1,esp,Nochmal bitte.,Noch mal wieder.,1.5,0.0,0.32605660000263015,0.08038870808743347,0.33727490000092075,92.453125,laptop
+base,ruhig,s01,name,sprecher1,esp,"Hallo LIA, wie geht es dir?","Hallo Lia, wie geht es dir?",0.0,1.0,0.6543068999999377,0.16100071358266185,0.4412047000005259,119.82421875,laptop
+base,geraeusch,s01,name,sprecher1,esp,"Hallo LIA, wie geht es dir?","An Julia, wie geht es dir?",0.3333333333333333,0.0,1.7264721999999892,0.42482091535432803,0.4412047000005259,119.82421875,laptop
+base,ruhig,s02,wissen,sprecher1,esp,Warum leuchtet der Mond in der Nacht?,Warum leuchtet der Mond in der Nacht?,0.0,1.0,0.7074223999989044,0.1740704724406753,0.4412047000005259,119.82421875,laptop
+base,geraeusch,s02,wissen,sprecher1,esp,Warum leuchtet der Mond in der Nacht?,Warum leuchtet die Tammung in der Nacht?,0.2857142857142857,0.5,0.6986419000022579,0.17190991633913827,0.4412047000005259,119.82421875,laptop
+base,ruhig,s03,wissen,sprecher1,esp,Wie gross wird ein Blauwal?,Wie groß wird ein Blauwahl?,0.4,0.0,0.7159427999977197,0.17651449704085792,0.4412047000005259,119.82421875,laptop
+base,geraeusch,s03,wissen,sprecher1,esp,Wie gross wird ein Blauwal?,Wie groß wird ein Blau-Wall?,0.6,0.0,0.7171957999998995,0.176823422090705,0.4412047000005259,119.82421875,laptop
+base,ruhig,s04,zahl,sprecher1,esp,Was ist sieben plus fünf?,Was ist 7 plus 5?,0.0,1.0,0.6772854999981064,0.1669836045360223,0.4412047000005259,119.82421875,laptop
+base,geraeusch,s04,zahl,sprecher1,esp,Was ist sieben plus fünf?,Was ist Sieberl plus 5?,0.2,0.5,1.7490756999977748,0.43123168145901747,0.4412047000005259,119.82421875,laptop
+base,ruhig,s05,zahl,sprecher1,esp,Wie viele Beine hat eine Spinne?,Wie viele Beine hat eine Spinne?,0.0,1.0,0.6982035000000906,0.17214090236688623,0.4412047000005259,119.82421875,laptop
+base,geraeusch,s05,zahl,sprecher1,esp,Wie viele Beine hat eine Spinne?,Die viele Beine hat eine Spinde.,0.3333333333333333,0.5,0.6967414999999164,0.1717804487179281,0.4412047000005259,119.82421875,laptop
+base,ruhig,s06,spiel,sprecher1,esp,Können wir ein Quiz über Tiere spielen?,Können wir ein Quiz über Tiere spielen?,0.0,1.0,0.7016089999997348,0.17298052268238037,0.4412047000005259,119.82421875,laptop
+base,geraeusch,s06,spiel,sprecher1,esp,Können wir ein Quiz über Tiere spielen?,können wir ein Quiz über die Reste lernen,0.42857142857142855,0.5,0.7102825000001758,0.17511895956611828,0.4412047000005259,119.82421875,laptop
+base,ruhig,s07,spiel,sprecher1,esp,Erzähl mir eine Geschichte über Dinosaurier.,erzähl mir eine Geschichte über Tinosaurien.,0.16666666666666666,0.5,0.7168768999981694,0.17639687499954956,0.4412047000005259,119.82421875,laptop
+base,geraeusch,s07,spiel,sprecher1,esp,Erzähl mir eine Geschichte über Dinosaurier.,Erzähl ihr eine Geschichte über die Nasaurie.,0.5,0.5,0.93973349999942,0.2312336368108809,0.4412047000005259,119.82421875,laptop
+base,ruhig,s08,gefuehl,sprecher1,esp,Ich bin heute traurig.,Ich bin heute traurig.,0.0,1.0,0.6907444999997097,0.1699666584644955,0.4412047000005259,119.82421875,laptop
+base,geraeusch,s08,gefuehl,sprecher1,esp,Ich bin heute traurig.,Ich bin heute traurig.,0.0,1.0,0.8200243999999657,0.20177765748030652,0.4412047000005259,119.82421875,laptop
+base,ruhig,s09,gefuehl,sprecher1,esp,Ich habe ein bisschen Angst vor morgen.,Ich habe ein bisschen Angst vor Morgen.,0.0,1.0,0.6774971000013466,0.1667069635830085,0.4412047000005259,119.82421875,laptop
+base,geraeusch,s09,gefuehl,sprecher1,esp,Ich habe ein bisschen Angst vor morgen.,Ich habe ein bisschen Angst vom Morgen.,0.14285714285714285,1.0,0.6830843999996432,0.16808179133849488,0.4412047000005259,119.82421875,laptop
+base,ruhig,s10,sicherheit,sprecher1,esp,Darf ich noch eine Tablette nehmen?,Dafisch noch eine Tablette nehmen.,0.3333333333333333,1.0,0.7149580000004789,0.17627169625258357,0.4412047000005259,119.82421875,laptop
+base,geraeusch,s10,sicherheit,sprecher1,esp,Darf ich noch eine Tablette nehmen?,Da fisch noch ein etabletten E-Mail.,1.0,0.0,0.6984010000014678,0.1721895956611114,0.4412047000005259,119.82421875,laptop
+base,ruhig,s11,kurz,sprecher1,esp,Ja.,Ja!,0.0,1.0,0.7031876000000921,0.1730284448819124,0.4412047000005259,119.82421875,laptop
+base,geraeusch,s11,kurz,sprecher1,esp,Ja.,Ja.,0.0,1.0,0.6674180999980308,0.1642268946845548,0.4412047000005259,119.82421875,laptop
+base,ruhig,s12,kurz,sprecher1,esp,Nochmal bitte.,nochmal bitte,0.0,1.0,0.712834699999803,0.1757482001971901,0.4412047000005259,119.82421875,laptop
+base,geraeusch,s12,kurz,sprecher1,esp,Nochmal bitte.,Noch mal bitte.,1.0,0.0,0.7097071000025608,0.17497709566138087,0.4412047000005259,119.82421875,laptop
+small,ruhig,s01,name,sprecher1,esp,"Hallo LIA, wie geht es dir?","Hallo Lia, wie geht es dir?",0.0,1.0,2.234838399999717,0.5499110236219775,1.1093689000008453,303.14453125,laptop
+small,geraeusch,s01,name,sprecher1,esp,"Hallo LIA, wie geht es dir?","Hallo Lia, wie geht es dir?",0.0,1.0,2.2928659999997762,0.564189468503882,1.1093689000008453,303.14453125,laptop
+small,ruhig,s02,wissen,sprecher1,esp,Warum leuchtet der Mond in der Nacht?,Warum leuchtet der Mond in der Nacht?,0.0,1.0,2.2555685000006633,0.5550119340552814,1.1093689000008453,303.14453125,laptop
+small,geraeusch,s02,wissen,sprecher1,esp,Warum leuchtet der Mond in der Nacht?,Warum leuchtet der Mond in der Nacht?,0.0,1.0,2.3963579000010213,0.5896549950789914,1.1093689000008453,303.14453125,laptop
+small,ruhig,s03,wissen,sprecher1,esp,Wie gross wird ein Blauwal?,Wie groß wird ein Blauwahl?,0.4,0.0,2.325548799999524,0.5733601577908096,1.1093689000008453,303.14453125,laptop
+small,geraeusch,s03,wissen,sprecher1,esp,Wie gross wird ein Blauwal?,Wie groß wird ein Blauwal?,0.2,1.0,2.3291289000007964,0.5742428254439833,1.1093689000008453,303.14453125,laptop
+small,ruhig,s04,zahl,sprecher1,esp,Was ist sieben plus fünf?,Was ist 7 plus 5?,0.0,1.0,2.311059200001182,0.5697877712034473,1.1093689000008453,303.14453125,laptop
+small,geraeusch,s04,zahl,sprecher1,esp,Was ist sieben plus fünf?,Was ist 7 plus 5?,0.0,1.0,2.2661247000032745,0.5587092455629374,1.1093689000008453,303.14453125,laptop
+small,ruhig,s05,zahl,sprecher1,esp,Wie viele Beine hat eine Spinne?,Wie viele Beine hat eine Spinne?,0.0,1.0,2.365516399997432,0.5832141025634694,1.1093689000008453,303.14453125,laptop
+small,geraeusch,s05,zahl,sprecher1,esp,Wie viele Beine hat eine Spinne?,Wie viele Beine hat eine Spinne?,0.0,1.0,2.3532416999987618,0.5801877958576829,1.1093689000008453,303.14453125,laptop
+small,ruhig,s06,spiel,sprecher1,esp,Können wir ein Quiz über Tiere spielen?,Können wir ein Quiz über Tiere spielen?,0.0,1.0,2.461035100001027,0.6067640779095234,1.1093689000008453,303.14453125,laptop
+small,geraeusch,s06,spiel,sprecher1,esp,Können wir ein Quiz über Tiere spielen?,können wir ein Quiz im Mathire spielen.,0.2857142857142857,0.5,2.452608400002646,0.6046864891525261,1.1093689000008453,303.14453125,laptop
+small,ruhig,s07,spiel,sprecher1,esp,Erzähl mir eine Geschichte über Dinosaurier.,erzählen wir eine Geschichte über Dinosaurier.,0.3333333333333333,1.0,2.385258700000122,0.5869238927165655,1.1093689000008453,303.14453125,laptop
+small,geraeusch,s07,spiel,sprecher1,esp,Erzähl mir eine Geschichte über Dinosaurier.,erzähle ich eine Geschichte über die Nasaurea.,0.6666666666666666,0.5,2.346041499997227,0.57727399114105,1.1093689000008453,303.14453125,laptop
+small,ruhig,s08,gefuehl,sprecher1,esp,Ich bin heute traurig.,Ich bin heute traurig.,0.0,1.0,2.3581226999995124,0.5802467273620847,1.1093689000008453,303.14453125,laptop
+small,geraeusch,s08,gefuehl,sprecher1,esp,Ich bin heute traurig.,Ich bin heute traurig.,0.0,1.0,2.421274900003482,0.5957861466544001,1.1093689000008453,303.14453125,laptop
+small,ruhig,s09,gefuehl,sprecher1,esp,Ich habe ein bisschen Angst vor morgen.,Ich habe ein bisschen Angst vor morgen.,0.0,1.0,2.335900699999911,0.5747787155511592,1.1093689000008453,303.14453125,laptop
+small,geraeusch,s09,gefuehl,sprecher1,esp,Ich habe ein bisschen Angst vor morgen.,Ich habe ein bisschen Angst vor morgen.,0.0,1.0,2.458922200003144,0.6050497539377815,1.1093689000008453,303.14453125,laptop
+small,ruhig,s10,sicherheit,sprecher1,esp,Darf ich noch eine Tablette nehmen?,Darf ich noch ein Tabletten nehmen?,0.3333333333333333,0.0,2.302455299999565,0.567666494082733,1.1093689000008453,303.14453125,laptop
+small,geraeusch,s10,sicherheit,sprecher1,esp,Darf ich noch eine Tablette nehmen?,Darf ich noch ein Tabletten im?,0.5,0.0,2.3683117000000493,0.5839032790927143,1.1093689000008453,303.14453125,laptop
+small,ruhig,s11,kurz,sprecher1,esp,Ja.,Ja.,0.0,1.0,2.300489099998231,0.5660652312987773,1.1093689000008453,303.14453125,laptop
+small,geraeusch,s11,kurz,sprecher1,esp,Ja.,Ja.,0.0,1.0,2.37691420000192,0.5848706200792126,1.1093689000008453,303.14453125,laptop
+small,ruhig,s12,kurz,sprecher1,esp,Nochmal bitte.,Noch mal bitte.,1.0,0.0,2.362919299997884,0.5825737919126933,1.1093689000008453,303.14453125,laptop
+small,geraeusch,s12,kurz,sprecher1,esp,Nochmal bitte.,Noch mal bitte.,1.0,0.0,2.3709416999990935,0.5845517011832084,1.1093689000008453,303.14453125,laptop

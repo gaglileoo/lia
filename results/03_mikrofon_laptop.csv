@@ -1,0 +1,49 @@
+modell,quelle,sprecher,id,erkannt,treffer,wer,pegel_rms,geraet
+base,esp,sprecher1,s01,"Hallo Lia, wie geht es dir?",1.0,0.0,0.02365661971271038,laptop
+small,esp,sprecher1,s01,"Hallo Lia, wie geht es dir?",1.0,0.0,0.02365661971271038,laptop
+base,laptop,sprecher1,s01,"Hallo Julia, wie geht es dir?",0.0,0.16666666666666666,0.07686392962932587,laptop
+small,laptop,sprecher1,s01,"Hallo Lia, wie geht es dir?",1.0,0.0,0.07686392962932587,laptop
+base,esp,sprecher1,s02,Warum leuchtet der Mond in der Nacht?,1.0,0.0,0.025266507640480995,laptop
+small,esp,sprecher1,s02,Warum leuchtet der Mond in der Nacht?,1.0,0.0,0.025266507640480995,laptop
+base,laptop,sprecher1,s02,Warum leuchtet der Mond in der Nacht?,1.0,0.0,0.06214706599712372,laptop
+small,laptop,sprecher1,s02,Warum leuchtet der Mond in der Nacht?,1.0,0.0,0.06214706599712372,laptop
+base,esp,sprecher1,s03,Wie groß wird ein Blauwahl?,0.0,0.4,0.021600153297185898,laptop
+small,esp,sprecher1,s03,Wie groß wird ein Blauwahl?,0.0,0.4,0.021600153297185898,laptop
+base,laptop,sprecher1,s03,Wie groß wird ein Blauwahl?,0.0,0.4,0.05805237591266632,laptop
+small,laptop,sprecher1,s03,Wie groß wird ein Blauwahl?,0.0,0.4,0.05805237591266632,laptop
+base,esp,sprecher1,s04,Was ist 7 plus 5?,1.0,0.0,0.020275777205824852,laptop
+small,esp,sprecher1,s04,Was ist 7 plus 5?,1.0,0.0,0.020275777205824852,laptop
+base,laptop,sprecher1,s04,Was ist die 7 Plus 5?,1.0,0.2,0.04638326168060303,laptop
+small,laptop,sprecher1,s04,Was ist 7 plus 5?,1.0,0.0,0.04638326168060303,laptop
+base,esp,sprecher1,s05,Wie viele Beine hat eine Spinne?,1.0,0.0,0.02787138521671295,laptop
+small,esp,sprecher1,s05,Wie viele Beine hat eine Spinne?,1.0,0.0,0.02787138521671295,laptop
+base,laptop,sprecher1,s05,Wie viele Beine hat eine Spinne?,1.0,0.0,0.06422851234674454,laptop
+small,laptop,sprecher1,s05,Wie viele Beine hat eine Spinne?,1.0,0.0,0.06422851234674454,laptop
+base,esp,sprecher1,s06,Können wir ein Quiz über Tiere spielen?,1.0,0.0,0.024774812161922455,laptop
+small,esp,sprecher1,s06,Können wir ein Quiz über Tiere spielen?,1.0,0.0,0.024774812161922455,laptop
+base,laptop,sprecher1,s06,können wir ein Quiz über Tiere spielen?,1.0,0.0,0.06458011269569397,laptop
+small,laptop,sprecher1,s06,Können wir ein Quiz über Tiere spielen?,1.0,0.0,0.06458011269569397,laptop
+base,esp,sprecher1,s07,erzähl mir eine Geschichte über Tinosaurien.,0.5,0.16666666666666666,0.02638743445277214,laptop
+small,esp,sprecher1,s07,erzählen wir eine Geschichte über Dinosaurier.,1.0,0.3333333333333333,0.02638743445277214,laptop
+base,laptop,sprecher1,s07,erzählen wir eine Geschichte über die Nasaurie.,0.5,0.6666666666666666,0.06864899396896362,laptop
+small,laptop,sprecher1,s07,Erzähl mir eine Geschichte über Dinosaurier.,1.0,0.0,0.06864899396896362,laptop
+base,esp,sprecher1,s08,Ich bin heute traurig.,1.0,0.0,0.016661880537867546,laptop
+small,esp,sprecher1,s08,Ich bin heute traurig.,1.0,0.0,0.016661880537867546,laptop
+base,laptop,sprecher1,s08,Ich bin heute traurig.,1.0,0.0,0.038589246571063995,laptop
+small,laptop,sprecher1,s08,Ich bin heute traurig.,1.0,0.0,0.038589246571063995,laptop
+base,esp,sprecher1,s09,Ich habe ein bisschen Angst vor Morgen.,1.0,0.0,0.01839258149266243,laptop
+small,esp,sprecher1,s09,Ich habe ein bisschen Angst vor morgen.,1.0,0.0,0.01839258149266243,laptop
+base,laptop,sprecher1,s09,Ich habe ein bisschen Angst vor Morgen.,1.0,0.0,0.04419265687465668,laptop
+small,laptop,sprecher1,s09,Ich habe ein bisschen Angst vor morgen.,1.0,0.0,0.04419265687465668,laptop
+base,esp,sprecher1,s10,Dafisch noch eine Tablette nehmen.,1.0,0.3333333333333333,0.016690682619810104,laptop
+small,esp,sprecher1,s10,Darf ich noch ein Tabletten nehmen?,0.0,0.3333333333333333,0.016690682619810104,laptop
+base,laptop,sprecher1,s10,Da fisch noch eine Tablette nehmen.,1.0,0.3333333333333333,0.03887896612286568,laptop
+small,laptop,sprecher1,s10,Darf ich noch eine Tablette nehmen?,1.0,0.0,0.03887896612286568,laptop
+base,esp,sprecher1,s11,Ja!,1.0,0.0,0.013331666588783264,laptop
+small,esp,sprecher1,s11,Ja.,1.0,0.0,0.013331666588783264,laptop
+base,laptop,sprecher1,s11,Ja.,1.0,0.0,0.04063145071268082,laptop
+small,laptop,sprecher1,s11,Ja.,1.0,0.0,0.04063145071268082,laptop
+base,esp,sprecher1,s12,nochmal bitte,1.0,0.0,0.014082822017371655,laptop
+small,esp,sprecher1,s12,Noch mal bitte.,0.0,1.0,0.014082822017371655,laptop
+base,laptop,sprecher1,s12,noch mal bitte.,0.0,1.0,0.03058519773185253,laptop
+small,laptop,sprecher1,s12,Noch mal bitter.,0.0,1.5,0.03058519773185253,laptop

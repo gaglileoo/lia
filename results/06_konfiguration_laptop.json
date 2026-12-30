@@ -1,0 +1,47 @@
+{
+  "stimme": "de_DE-thorsten-low",
+  "length_scale": 1.0,
+  "sample_rate": 16000,
+  "stimmen": {
+    "de_DE-thorsten-medium": 22050,
+    "de_DE-thorsten-low": 16000,
+    "de_DE-kerstin-low": 16000,
+    "de_DE-ramona-low": 16000,
+    "de_DE-karlsson-low": 16000,
+    "de_DE-pavoque-low": 16000
+  },
+  "textregeln": [
+    [
+      "[*#_`]+",
+      ""
+    ],
+    [
+      "[\\U0001F300-\\U0001FAFF☀-➿]",
+      ""
+    ],
+    [
+      "\\bz\\.\\s?B\\.",
+      "zum Beispiel"
+    ],
+    [
+      "\\bd\\.\\s?h\\.",
+      "das heisst"
+    ],
+    [
+      "(?<=\\d),(?=\\d)",
+      " Komma "
+    ],
+    [
+      "\\b(\\d+)\\s?kg\\b",
+      "\\1 Kilogramm"
+    ],
+    [
+      "\\b(\\d+)\\s?cm\\b",
+      "\\1 Zentimeter"
+    ]
+  ],
+  "geraet": "laptop",
+  "hoerbewertung_vollstaendig": true,
+  "praxisfaelle": 5,
+  "vorlaeufig": false
+}

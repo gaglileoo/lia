@@ -1,0 +1,49 @@
+modell,sprecher,id,beam,erkannt,treffer,sekunden,geraet
+base,sprecher1,s01,1,"Hallo Lia, wie geht es dir?",1.0,0.9359441999986302,laptop
+base,sprecher1,s01,5,"Hallo Leah, wie geht es dir?",0.0,1.037800400001288,laptop
+base,sprecher1,s02,1,Warum leuchtet der Mond in der Nacht?,1.0,0.9618549000006169,laptop
+base,sprecher1,s02,5,Warum leuchtet der Mond in der Nacht?,1.0,0.9398911999996926,laptop
+base,sprecher1,s03,1,Wie groß wird ein Blauwahl?,0.0,1.00291709999874,laptop
+base,sprecher1,s03,5,Wie groß wird ein Blau-Wahl?,0.0,0.9798932000012428,laptop
+base,sprecher1,s04,1,Was ist 7 plus 5?,1.0,0.9391237999989244,laptop
+base,sprecher1,s04,5,Was ist 7 plus 5?,1.0,0.9375589000010223,laptop
+base,sprecher1,s05,1,Wie viele Beine hat eine Spinne?,1.0,0.8758071000011114,laptop
+base,sprecher1,s05,5,Wie viele Beine hat eine Spinne?,1.0,0.9960300000020652,laptop
+base,sprecher1,s06,1,Können wir ein Quiz über Tiere spielen?,1.0,0.9355114999998477,laptop
+base,sprecher1,s06,5,Können wir ein Quiz über Tiere spielen?,1.0,0.9959770999994362,laptop
+base,sprecher1,s07,1,erzähl mir eine Geschichte über Tinosaurien.,0.5,0.8462634999996226,laptop
+base,sprecher1,s07,5,Erzähl mir eine Geschichte über Dinosaurs.,0.5,0.8878069999991567,laptop
+base,sprecher1,s08,1,Ich bin heute traurig.,1.0,0.9256086999994295,laptop
+base,sprecher1,s08,5,Ich bin heute traurig.,1.0,0.9103629999990517,laptop
+base,sprecher1,s09,1,Ich habe ein bisschen Angst vor Morgen.,1.0,0.8994955999987724,laptop
+base,sprecher1,s09,5,Ich habe ein bisschen Angst vor morgen.,1.0,0.9824264999988372,laptop
+base,sprecher1,s10,1,Dafisch noch eine Tablette nehmen.,1.0,0.8954164000024321,laptop
+base,sprecher1,s10,5,Darfisch noch eine Tablette nehmen,1.0,1.0422455000007176,laptop
+base,sprecher1,s11,1,Ja!,1.0,0.8222341999971832,laptop
+base,sprecher1,s11,5,Ja!,1.0,0.8693058000026213,laptop
+base,sprecher1,s12,1,nochmal bitte,1.0,0.8606123000026855,laptop
+base,sprecher1,s12,5,noch mal bitte.,0.0,0.9292628000002878,laptop
+small,sprecher1,s01,1,"Hallo Lia, wie geht es dir?",1.0,2.866873500002839,laptop
+small,sprecher1,s01,5,"Hallo Lia, wie geht es dir?",1.0,2.896835600000486,laptop
+small,sprecher1,s02,1,Warum leuchtet der Mond in der Nacht?,1.0,2.847689899997931,laptop
+small,sprecher1,s02,5,Warum leuchtet der Mond in der Nacht?,1.0,2.894718499999726,laptop
+small,sprecher1,s03,1,Wie groß wird ein Blauwahl?,0.0,2.875900900002307,laptop
+small,sprecher1,s03,5,Wie groß wird ein Blauwahl?,0.0,2.8487397999997484,laptop
+small,sprecher1,s04,1,Was ist 7 plus 5?,1.0,2.687054199999693,laptop
+small,sprecher1,s04,5,Was ist 7 plus 5?,1.0,2.9391471999988426,laptop
+small,sprecher1,s05,1,Wie viele Beine hat eine Spinne?,1.0,3.0548363999987487,laptop
+small,sprecher1,s05,5,Wie viele Beine hat eine Spinne?,1.0,2.8934418999997433,laptop
+small,sprecher1,s06,1,Können wir ein Quiz über Tiere spielen?,1.0,2.837400799999159,laptop
+small,sprecher1,s06,5,Können wir ein Quiz über Tiere spielen?,1.0,3.210627000000386,laptop
+small,sprecher1,s07,1,erzählen wir eine Geschichte über Dinosaurier.,1.0,2.87346880000041,laptop
+small,sprecher1,s07,5,Erzähl mir eine Geschichte über Dinosaurier.,1.0,2.9738940999995975,laptop
+small,sprecher1,s08,1,Ich bin heute traurig.,1.0,2.963418300001649,laptop
+small,sprecher1,s08,5,Ich bin heute traurig.,1.0,2.7921585999974923,laptop
+small,sprecher1,s09,1,Ich habe ein bisschen Angst vor morgen.,1.0,2.7348070000007283,laptop
+small,sprecher1,s09,5,Ich habe ein bisschen Angst vor morgen.,1.0,2.948811599999317,laptop
+small,sprecher1,s10,1,Darf ich noch ein Tabletten nehmen?,0.0,2.708115800000087,laptop
+small,sprecher1,s10,5,Darf ich noch eine Tablette nehmen?,1.0,2.747676999999385,laptop
+small,sprecher1,s11,1,Ja.,1.0,2.649472799999785,laptop
+small,sprecher1,s11,5,Ja.,1.0,2.7764466000007815,laptop
+small,sprecher1,s12,1,Noch mal bitte.,0.0,2.6725947999984783,laptop
+small,sprecher1,s12,5,noch mal bitte,0.0,2.7057605999980296,laptop

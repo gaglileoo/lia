@@ -1,0 +1,37 @@
+modell,sprecher,id,referenz,erkannt,hochdeutsch,mundart,geraet
+tiny,sprecher1,s01,"Hallo LIA, wie geht es dir?","Euer Lea, wie Gott ist hier.",0.0,0.0,laptop
+base,sprecher1,s01,"Hallo LIA, wie geht es dir?","Hoi Lea, wir geht's dir!",1.0,0.0,laptop
+small,sprecher1,s01,"Hallo LIA, wie geht es dir?","Hoi Lea, wie Gott dir!",1.0,0.0,laptop
+tiny,sprecher1,s02,Warum leuchtet der Mond in der Nacht?,Warum lügt das Monk in den Nacht?,1.0,0.0,laptop
+base,sprecher1,s02,Warum leuchtet der Mond in der Nacht?,Warum luchtet der Mond in der Nacht?,1.0,0.5,laptop
+small,sprecher1,s02,Warum leuchtet der Mond in der Nacht?,Warum luchtet der Mond in der Nacht?,1.0,0.5,laptop
+tiny,sprecher1,s03,Wie gross wird ein Blauwal?,Wie groß wird ein blauval?,0.0,0.0,laptop
+base,sprecher1,s03,Wie gross wird ein Blauwal?,wie groß wird ein blau-wall,0.0,0.0,laptop
+small,sprecher1,s03,Wie gross wird ein Blauwal?,Wie groß wird ein Blauwahl?,0.0,0.0,laptop
+tiny,sprecher1,s04,Was ist sieben plus fünf?,Was ich siebe plus füfft?,1.0,0.0,laptop
+base,sprecher1,s04,Was ist sieben plus fünf?,Was ich siebe plus füfe.,1.0,0.0,laptop
+small,sprecher1,s04,Was ist sieben plus fünf?,Was ist 7 plus 5?,1.0,1.0,laptop
+tiny,sprecher1,s05,Wie viele Beine hat eine Spinne?,Wir füllen bei Hattespine.,0.5,0.0,laptop
+base,sprecher1,s05,Wie viele Beine hat eine Spinne?,"Wir fiel bei, hat das Spinner.",1.0,0.0,laptop
+small,sprecher1,s05,Wie viele Beine hat eine Spinne?,Wie viel bei hättest du spielen?,1.0,0.0,laptop
+tiny,sprecher1,s06,Können wir ein Quiz über Tiere spielen?,Ich will mal ein Quiz über Tierspiele.,1.0,0.5,laptop
+base,sprecher1,s06,Können wir ein Quiz über Tiere spielen?,können wir ein Quiz über Tier spielen.,1.0,0.5,laptop
+small,sprecher1,s06,Können wir ein Quiz über Tiere spielen?,können wir ein Quiz über die Tür spielen.,1.0,0.5,laptop
+tiny,sprecher1,s07,Erzähl mir eine Geschichte über Dinosaurier.,"Erzählme Reckschicht, die bei Tinosaurio.",0.5,0.0,laptop
+base,sprecher1,s07,Erzähl mir eine Geschichte über Dinosaurier.,Erzählme eine Geschichte über die Nussauria.,0.5,0.5,laptop
+small,sprecher1,s07,Erzähl mir eine Geschichte über Dinosaurier.,Erzähl mir eine Geschichte über Dinosaurier.,1.0,1.0,laptop
+tiny,sprecher1,s08,Ich bin heute traurig.,Ich bin hier drurig.,1.0,0.0,laptop
+base,sprecher1,s08,Ich bin heute traurig.,Ich bin heute traurig.,1.0,1.0,laptop
+small,sprecher1,s08,Ich bin heute traurig.,Ich bin heute trodig.,1.0,0.0,laptop
+tiny,sprecher1,s09,Ich habe ein bisschen Angst vor morgen.,Ich habe ein bisschen Angst vor morgen.,1.0,1.0,laptop
+base,sprecher1,s09,Ich habe ein bisschen Angst vor morgen.,Ich kann eine Bezle Angst von morgen.,1.0,1.0,laptop
+small,sprecher1,s09,Ich habe ein bisschen Angst vor morgen.,Ich habe eine bisschen Angst vom Morgen.,1.0,1.0,laptop
+tiny,sprecher1,s10,Darf ich noch eine Tablette nehmen?,Du hast noch ein Blätten.,0.0,0.0,laptop
+base,sprecher1,s10,Darf ich noch eine Tablette nehmen?,die auf die Hühnung und die Blätter.,1.0,0.0,laptop
+small,sprecher1,s10,Darf ich noch eine Tablette nehmen?,Da fangen wir jetzt zu den Tabletten.,0.0,0.0,laptop
+tiny,sprecher1,s11,Ja.,Jo!,1.0,0.0,laptop
+base,sprecher1,s11,Ja.,Jo,1.0,0.0,laptop
+small,sprecher1,s11,Ja.,Jo.,1.0,0.0,laptop
+tiny,sprecher1,s12,Nochmal bitte.,Normal bitte.,0.0,0.0,laptop
+base,sprecher1,s12,Nochmal bitte.,Normal bittet.,1.0,0.0,laptop
+small,sprecher1,s12,Nochmal bitte.,normal bitte,0.0,0.0,laptop
