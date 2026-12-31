@@ -22,6 +22,15 @@ dependencies = [
   "pyserial==3.5",
 ]
 
+[project.optional-dependencies]
+cad = [
+  "manifold3d==3.5.5",
+  "trimesh==5.2.2",
+  "numpy==2.5.4",
+  "scipy==1.18.1",
+  "shapely==2.2.0",
+]
+
 [dependency-groups]
 dev = [
   "jupyterlab==4.6.5",
